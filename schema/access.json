@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "netlify",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.netlify-dns.access.apiToken.label",
+        "placeholderKey": "plugin.netlify-dns.access.apiToken.placeholder",
+        "tooltipKey": "plugin.netlify-dns.access.apiToken.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      }
+    ]
+  }
+}
