@@ -1,4 +1,8 @@
 {
   "plugin.netlify-dns.name": "Netlify",
-  "plugin.netlify-dns.description": "通过 Netlify 完成 ACME DNS-01 验证。"
+  "plugin.netlify-dns.description": "通过 Netlify 完成 ACME DNS-01 验证。",
+  "plugin.netlify-dns.access.name": "Netlify",
+  "plugin.netlify-dns.access.apiToken.label": "Netlify API Token",
+  "plugin.netlify-dns.access.apiToken.placeholder": "请输入 Netlify API Token",
+  "plugin.netlify-dns.access.apiToken.tooltip": "这是什么？请参阅 <a href=\"https://docs.netlify.com/api/get-started/#authentication\" target=\"_blank\">https://docs.netlify.com/api/get-started/#authentication</a>"
 }

@@ -1,4 +1,8 @@
 {
   "plugin.netlify-dns.name": "Netlify",
-  "plugin.netlify-dns.description": "ACME DNS-01 via Netlify."
+  "plugin.netlify-dns.description": "ACME DNS-01 via Netlify.",
+  "plugin.netlify-dns.access.name": "Netlify",
+  "plugin.netlify-dns.access.apiToken.label": "Netlify API token",
+  "plugin.netlify-dns.access.apiToken.placeholder": "Please enter Netlify API token",
+  "plugin.netlify-dns.access.apiToken.tooltip": "For more information, see <a href=\"https://docs.netlify.com/api/get-started/#authentication\" target=\"_blank\">https://docs.netlify.com/api/get-started/#authentication</a>"
 }
